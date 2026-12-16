@@ -1,0 +1,16 @@
+sqrt12 = 3.4641
+X_n(n=259) = 45.567
+claimed attack, c=sqrt12, 256-bit field: 2^157.8 transitions
+Pollard rho on 256-bit prime-order group: 2^127.8 group ops
+c needed to beat rho at 256 bits: 2.809
+crossover: rho is better below ~418-bit fields
+c=3.1623 [sqrt10 (their first target)]: 2^144.1
+c=3.0000 [3 (their primary target)]: 2^136.7
+c=2.8284 [2sqrt2]: 2^128.9
+c=2.4495 [sqrt6 (CM/j=0 companion claim)]: 2^111.6
+P-384: attack 2^199.8 vs rho 2^192.0
+P-521: attack 2^238.3 vs rho 2^260.5
+
+secp256k1: p ~ 2^256, p mod 3 = 1 (curve y^2=x^3+7 has j=0, CM disc -3)
+
+2^128 ~ 3.40e+38, 2^158 ~ 3.65e+47

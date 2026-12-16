@@ -1,0 +1,21 @@
+[2] 12-bit prime-order curve, full pipeline
+[2] searching a 12-bit prime-order curve ...
+[2] curve y^2=x^3+1291x+3949 over F_p, p=4099, #E=4073 (prime), found in 0.0s
+[2] params: n=16 a=4 B=17 Y=17 J*=256 chain steps=5 -> M=4073
+    ... order sweep k0=1 center A=64 witnesses=None (omega=833, queries=3185)
+    ... order sweep k0=1 center A=128 witnesses=None (omega=1921, queries=7345)
+    ... order sweep k0=1 center A=192 witnesses=None (omega=3009, queries=11505)
+    ... order sweep k0=1 center A=256 witnesses=4073 (omega=4098, queries=15666)
+    ... order sweep k0=1 center A=320 witnesses=4073 (omega=5186, queries=19826)
+    ... order sweep k0=1 center A=384 witnesses=4073 (omega=6274, queries=23986)
+    ... order sweep k0=1 center A=448 witnesses=4073 (omega=7362, queries=28146)
+    ... order sweep k0=1 center A=512 witnesses=4073 (omega=8452, queries=32313)
+[2] ORDER via sphere search: r=4073 == #E  [30.3s, 34458 sphere queries, 9013 Omega evals]
+[2] log search: k0=1, centers 0..240, shells 0..64
+[2] log secret #0: s=1079 recovered in 5.4s (4177 queries, 1090 Omega evals)
+[2] log secret #1: s=811 recovered in 3.9s (3147 queries, 828 Omega evals)
+[2] log secret #2: s=3164 recovered in 17.2s (12100 queries, 3169 Omega evals)
+[2] negative-control curve #E=4115=[5, 823], ord(P)=823, Q of order 4115 (0.2s)
+[2] NEGATIVE CONTROL: Q outside <P> -> all sphere sums vanish, NO SOLUTION returned correctly [4.3s, 3250 queries, 850 Omega evals]
+[2] stage 2 complete
+results written to stage2_results.json

@@ -1,0 +1,7 @@
+1. domain parameters match SEC2/NIST closed forms: PASS
+2. secp256k1 n prime: True, secp256r1 n prime: True (probabilistic MR, 48 bases)
+3. toy-F17: 19 distinct multiples of G (expect 19)
+4. balanced_digits roundtrip over [-62,62] PASS, overflow guard PASS (but it is dead code)
+5. secret 0 (Q = infinity) recovered as 0 at shell J=0 with 1 call(s)
+6. paper params at q~2^256: d ~= 19.7 blocks, log2 Y ~= 13.2, full digit box ~= 2^259 points
+   i.e. oracle enumeration ~= 8x exhaustive scalar search; Pollard rho is 2^128 -- the oracle layer alone is not an attack

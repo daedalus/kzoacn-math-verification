@@ -1,0 +1,10 @@
+[0] identity battery
+[0] rank-1 axioms + support vs group law: PASS
+[0] rank-2 axioms/support/X on 169 indices: PASS
+[0] Ward cyclic identity + polar identity (150 random triples): PASS
+[0] halving recursion == determinant on 100 indices incl. 2 hits: PASS
+[0] W_{bv} = W_v * C_{b,v} for b in {3,5,7,9,15,17} (determinant anchor): PASS
+[0] composition (3.10) and chain form (4.12): PASS
+[0] hit property C=b*X^l at 3 zeros of W: PASS
+[0] Lemma 4.1 isolation (60 random cases): PASS
+[0] identity battery complete

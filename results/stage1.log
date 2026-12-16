@@ -1,0 +1,7 @@
+[1] paper Example 3.3 (F13) and toy end-to-end
+[1] Example 3.3 table reproduced EXACTLY; gate identity + support: PASS
+[1] rank-2 Omega support exhaustive (toy, digit chain w/ composition): PASS
+[1] toy order found = 19 (enumeration path, 0.000s)
+[1] toy log search (fallback path) recovered 4/4 secrets incl. edge cases
+[1] sphere-sum micro-check: nonzero shells [(0, 49), (34, 64), (51, 36)] isolate the secret and extraction returns 7: PASS
+[1] digit-chain Omega (M=9, Y=17, h>0 composition) support: PASS
